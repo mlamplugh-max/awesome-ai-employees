@@ -90,6 +90,7 @@ Human oversight of an AI employee has four working parts: approval gates that pa
 - [OpenAgentSafety](https://arxiv.org/abs/2507.06134) - Vijayvargiya et al., ICLR 2026; 350+ multi-turn tasks with real tools; unsafe behaviour on 51.2%–72.7% of safety-vulnerable tasks across five models.
 - [12-Factor Agents](https://github.com/humanlayer/12-factor-agents) - Engineering principles for production agents; Factor 7, "Contact humans with tool calls", makes approval a first-class step; 26.3k stars.
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) - AI RMF 1.0 (January 2023) with Govern, Map, Measure and Manage functions, plus the Generative AI Profile NIST-AI-600-1 (July 2024).
+- [Checking agent booking confirmations](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations) - Compares booking confirmations from an n8n workflow with the underlying reservation records and provides the fixtures for replay.
 
 ## Buying guide: questions to ask a vendor
 
